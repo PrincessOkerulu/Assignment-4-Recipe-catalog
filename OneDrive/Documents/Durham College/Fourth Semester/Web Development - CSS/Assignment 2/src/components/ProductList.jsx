@@ -1,3 +1,4 @@
+// student name: Princess Okerulu
 import React from 'react'
 import ProductCard from './ProductCard'
 

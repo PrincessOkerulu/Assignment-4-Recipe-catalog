@@ -59,7 +59,7 @@ export default function App() {
     }
   }, [products])
 
-  // Derived list (filter + sort)
+  // Derived list 
   const visible = useMemo(() => {
     let filtered = products.filter(p =>
       p.name.toLowerCase().includes(query.toLowerCase())
@@ -80,7 +80,7 @@ export default function App() {
     return filtered
   }, [products, query, sortKey, sortDir])
 
-  // Auto-dismiss banner
+  // Auto dismiss banner
   useEffect(() => {
     if (banner) {
       const timer = setTimeout(() => setBanner(null), 2000)
