@@ -74,3 +74,11 @@ Vite
 ```bash
 npm install
 npm run dev
+
+## Live URL
+
+https://princessokerulu.github.io/Assignment-4-Recipe-catalog
+
+## GitHub Repository
+
+https://github.com/PrincessOkerulu/Assignment-4-Recipe-catalog
